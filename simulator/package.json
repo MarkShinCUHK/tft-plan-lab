@@ -1,0 +1,10 @@
+{
+  "name": "tft-match-review",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "pack": "node pack.mjs",
+    "test": "node --test"
+  }
+}

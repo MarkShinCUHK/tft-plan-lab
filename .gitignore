@@ -1,0 +1,10 @@
+/opgg-mcp-audit/
+/opgg-mcp-audit.zip
+/sites/
+/simulator/tft-samples.js
+/simulator/tft-lab.test.js
+
+node_modules/
+.env
+.env.*
+!.env.example
